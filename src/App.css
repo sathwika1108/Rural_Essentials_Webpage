@@ -1,0 +1,199 @@
+body {
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  background: #f8fafb;
+  margin: 0;
+  color: #1b3438;
+}
+
+/* Navbar */
+nav {
+  background: linear-gradient(90deg, #25963c 60%, #f7921e 100%);
+  color: #fff;
+  padding: 0.7em 1.8em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav span {
+  font-weight: bold;
+  font-size: 1.3em;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.6em;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.08em;
+  padding: 0.36em 0.8em;
+  border-radius: 5px;
+  transition: background 0.15s;
+}
+
+nav a:hover {
+  background: #218135;
+}
+
+/* Sections */
+section {
+  background: #fff;
+  margin: 1.5em auto;
+  padding: 2em 2em 1.2em 2em;
+  max-width: 1000px;
+  box-shadow: 0 6px 22px #62b05714, 0 1.5px 1.5px #2221;
+  border-radius: 18px;
+}
+
+h2, h3 {
+  color: #25963c;
+  margin-top: 0;
+}
+
+/* Service/product Cards */
+.service-card, .product-card {
+  background: #f5fdf7;
+  border: 1px solid #d3f1e0;
+  border-radius: 18px;
+  box-shadow: 0 2px 9px #62b05713;
+  padding: 1.1em 1.2em;
+  text-align: center;
+  margin: 0.5em;
+  width: 145px;
+  transition: box-shadow 0.2s, transform 0.1s;
+}
+
+.service-card:hover, .product-card:hover {
+  box-shadow: 0 4px 19px 0 #72d4282d;
+  transform: translateY(-3px) scale(1.03);
+}
+
+.service-card h4, .product-card h4 {
+  margin: 0.4em 0 0.15em 0;
+  font-size: 1.1em;
+}
+
+.product-card p {
+  margin: 0.35em 0 0 0;
+  color: #f7921e;
+  font-weight: 500;
+}
+
+.product-card button {
+  background: #f7921e;
+  color: #fff;
+  border: none;
+  padding: 0.34em 1.1em;
+  font-size: 1em;
+  border-radius: 7px;
+  margin-top: 0.8em;
+  transition: background 0.19s;
+  cursor: pointer;
+}
+.product-card button:hover {
+  background: #25963c;
+}
+
+input, textarea, select {
+  border: 1px solid #d2e3dd;
+  padding: 0.6em 1em;
+  border-radius: 7px;
+  font-size: 1em;
+  margin: 0.6em 0;
+  width: 98%;
+  box-sizing: border-box;
+  background: #f8fafb;
+  transition: border 0.18s;
+}
+input:focus, textarea:focus, select:focus {
+  border: 1.5px solid #f7921e;
+  outline: none;
+}
+
+button, .btn {
+  background: #25963c;
+  color: #fff;
+  border: none;
+  padding: 0.5em 1.3em;
+  font-size: 1.09em;
+  border-radius: 6px;
+  margin-top: 0.6em;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+button:hover, .btn:hover {
+  background: #f7921e;
+}
+
+/* Contact Form */
+form {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  display: flex;
+  flex-direction: column;
+  max-width: 350px;
+}
+
+form input, form textarea {
+  margin-bottom: 0.7em;
+}
+
+/* Booking cart/app */
+ul {
+  list-style-type: disc;
+  margin-left: 1.3em;
+}
+
+.cart {
+  background: #fffaeb;
+  border: 1px solid #f7921e44;
+  border-radius: 11px;
+  padding: 1em;
+  margin: 1em 0;
+}
+
+footer {
+  background: #25963c;
+  color: #fff;
+  text-align: center;
+  padding: 1em;
+  margin-top: 2em;
+  border-radius: 6px 6px 0 0;
+  font-size: 1em;
+}
+
+@media (max-width: 700px) {
+  section {
+    padding: 1em 0.2em 0.7em 0.7em;
+  }
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.5em 1em;
+  }
+  nav ul {
+    gap: 0.7em;
+    font-size: 0.97em;
+  }
+  .service-card, .product-card {
+    width: 98%;
+    margin: 0.6em auto;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  background: #e0f5ec;
+}
+::-webkit-scrollbar-thumb {
+  background: #25963c42;
+  border-radius: 8px;
+}
